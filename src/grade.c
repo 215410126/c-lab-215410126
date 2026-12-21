@@ -8,8 +8,13 @@
 /* ===== Level 1:運算 + 迴圈 ===== */
 int sum_scores(int a[], int n)
 {
-    /* TODO: 用 for 迴圈把 a[0] ~ a[n-1] 加總 */
-    return 0;
+    int total = 0;
+    int i;
+
+    for (i = 0; i < n; i++)
+        total += a[i];
+
+    return total;
 }
 
 double average(int sum, int n)
