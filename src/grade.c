@@ -3,6 +3,7 @@
  * 每個函式目前都是「假的」回傳值,所以程式能編譯,但測試會失敗。
  * 一次完成一個 Level,執行 make test 看看過了幾關,再 commit + push。
  */
+#include <math.h>
 #include "grade.h"
 
 /* ===== Level 1:運算 + 迴圈 ===== */
@@ -23,6 +24,11 @@ double average(int sum, int n)
         return 0.0;
 
     return (double)sum / n;
+}
+
+int curve(int score)
+{
+    return (int)(sqrt((double)score) * 10.0);
 }
 
 /* ===== Level 2:分支 ===== */
